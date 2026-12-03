@@ -1,0 +1,143 @@
+/* =========================================
+   PENGUZILLA DEV - GLOBAL DESIGN SYSTEM
+   ========================================= */
+
+/* 1. CSS Variables */
+:root {
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    /* Main colours */
+    --color-background: #100D19;
+    --color-surface: #191426;
+    --color-surface-light: #241B35;
+
+    /* Purple neon palette */
+    --color-primary: #8247E5;
+    --color-primary-light: #B794FF;
+    --color-accent: #E372F5;
+
+    /* Text colours */
+    --color-text: #F1EDF8;
+    --color-text-muted: #AAA1BB;
+
+    /* Borders and effects */
+    --color-border: rgba(183, 148, 255, 0.18);
+    --color-glow: rgba(130, 71, 229, 0.25);
+
+    /* Typography */
+    --font-main: "Segoe UI", Arial, sans-serif;
+
+    /* Layout */
+    --container-width: 1200px;
+    --border-radius: 12px;
+
+    /* Smooth transitions */
+    --transition: 0.25s ease;
+
+    color: var(--color-text);
+    background: var(--color-background);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* 2. Reset browser defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 3. HTML and Body */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    font-family: var(--font-main);
+    color: var(--color-text);
+
+    background:
+        radial-gradient(
+            ellipse at 15% 10%,
+            rgba(130, 71, 229, 0.12),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 85% 80%,
+            rgba(227, 114, 245, 0.07),
+            transparent 40%
+        ),
+        var(--color-background);
+}
+
+/* 4. Main Application */
+#root {
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* 5. Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--color-text);
+    line-height: 1.2;
+}
+
+/* 6. Paragraphs */
+p {
+    color: var(--color-text-muted);
+    line-height: 1.7;
+}
+
+/* 7. Links */
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+/* 8. Buttons */
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* 9. Images */
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* 10. Selection Highlight */
+::selection {
+    background: var(--color-primary);
+    color: #FFFFFF;
+}
+
+/* 11. Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-accent);
+}
