@@ -25,7 +25,7 @@ function Home() {
 
                     <img
                         className="hero-logo"
-                        src="/images/penguzilla-logo.png"
+                        src={`${import.meta.env.BASE_URL}images/penguzilla-logo.png`}
                         alt="Penguzilla Development Mascot"
                     />
 
@@ -132,7 +132,7 @@ function Home() {
                     <div className="latest-project-visual">
                         <div className="project-visual-glow"></div>
                         <img
-                            src="/images/alcohol-maker-showcase.png"
+                            src={`${import.meta.env.BASE_URL}images/alcohol-maker-showcase.png`}
                             alt="Penguzilla Alcohol Making System showcase"
                         />
                     </div>
@@ -246,7 +246,7 @@ function Home() {
 
                     <div className="homepage-about-mark">
                         <img
-                            src="/images/penguzilla-logo.png"
+                            src={`${import.meta.env.BASE_URL}images/penguzilla-logo.png`}
                             alt="Penguzilla mascot"
                         />
                     </div>

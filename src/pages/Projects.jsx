@@ -21,7 +21,7 @@ const projects = [
         technologies: ["Lua", "FiveM", "Qbox", "ox_inventory"],
         video: "https://www.youtube-nocookie.com/embed/BhESNpPF9CQ",
         // tebex: "https://your-tebex-store-link-here",
-        image: "/images/projects/fishing.png",
+        image: `${import.meta.env.BASE_URL}images/projects/fishing.png`,
     },
 
     {
@@ -42,7 +42,7 @@ const projects = [
         ],
         video: "https://www.youtube-nocookie.com/embed/lGweY-MPY-g",
         // tebex: "https://your-tebex-store-link-here",
-        image: "/images/projects/alcohol-making.png",
+        image: `${import.meta.env.BASE_URL}images/projects/alcohol-making.png`,
     },
 
 
@@ -60,7 +60,7 @@ const projects = [
             "Player Interactions",
         ],
         video: "https://www.youtube-nocookie.com/embed/8Dj9DCAvr6A",
-        image: "/images/projects/plakkie.png",
+        image: `${import.meta.env.BASE_URL}images/projects/plakkie.png`,
     },
 
 
@@ -81,7 +81,7 @@ const projects = [
             "Custom NUI",
         ],
         video: "https://www.youtube-nocookie.com/embed/hSCTFz2wvvo",
-        image: "/images/projects/cards.png",
+        image: `${import.meta.env.BASE_URL}images/projects/cards.png`,
     },
 
 
@@ -100,7 +100,7 @@ const projects = [
             "ox_target",
         ],
         video: "https://www.youtube-nocookie.com/embed/Agny0g6bRmY",
-        image: "/images/projects/trash.png",
+        image: `${import.meta.env.BASE_URL}images/projects/trash.png`,
     },
 
 
@@ -121,7 +121,7 @@ const projects = [
             "Custom Minigames",
         ],
         video: "https://www.youtube-nocookie.com/embed/G0g9VvlUgu8",
-        image: "/images/projects/grave.png",
+        image: `${import.meta.env.BASE_URL}images/projects/grave.png`,
     },
 
 
@@ -139,7 +139,7 @@ const projects = [
             "Interactive Storytelling",
         ],
         video: "https://www.youtube-nocookie.com/embed/H7CdCm-nZjs",
-        image: "/images/projects/heart.png",
+        image: `${import.meta.env.BASE_URL}images/projects/heart.png`,
     },
 
 
@@ -151,7 +151,7 @@ const projects = [
             "A personal productivity application concept for managing tasks, projects, ideas and notes across devices.",
         status: "In Development",
         technologies: ["Python", "Kivy"],
-        image: "/images/projects/planner.png",
+        image: `${import.meta.env.BASE_URL}images/projects/planner.png`,
     },
 ];
 

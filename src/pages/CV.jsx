@@ -147,7 +147,7 @@ function CV() {
             <div className="cv-profile glass-card">
                 <div className="cv-portrait-wrapper">
                     <img
-                    src="/images/carin-mandy-portrait.png"
+                    src={`${import.meta.env.BASE_URL}images/carin-mandy-portrait.png`}
                     alt="Carin Mandy Botha"
                     className="cv-portrait"
                     />

@@ -21,7 +21,7 @@ function Navbar() {
 
                 <Link to="/" className="navbar-brand">
                     <img
-                        src="/images/penguzilla-logo.png"
+                        src={`${import.meta.env.BASE_URL}images/penguzilla-logo.png`}
                         alt="Penguzilla Dev Logo"
                     />
                     <span>Penguzilla <strong>Development</strong></span>
