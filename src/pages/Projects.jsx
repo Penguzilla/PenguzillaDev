@@ -128,7 +128,7 @@ const projects = [
     },
 
     {
-        id: "haircare-system",
+        id: "haircare",
         title: "Haircare System",
         category: "FiveM Development",
         description:
@@ -143,7 +143,7 @@ const projects = [
             "ox_target",
             "Custom Minigames",
         ],
-        video: "https://youtu.be/zvA0HHhtELo?si=Xo2N4SiFbeDLk5P3",
+        video: "https://www.youtube-nocookie.com/embed/zvA0HHhtELo",
         tebex: "https://mr-speeb-scripts.tebex.io/package/7865081",
         image: `${import.meta.env.BASE_URL}images/projects/haircare.png`,
     },

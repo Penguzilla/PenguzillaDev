@@ -675,7 +675,7 @@ const projects = {
         ],
     },
 
-    "haircare-system": {
+    "haircare": {
         title: "Penguzilla Haircare",
         category: "FiveM Development",
         status: "Developed",
@@ -693,7 +693,7 @@ const projects = {
             "Custom Hairstyle Support",
         ],
 
-        video: "https://youtu.be/zvA0HHhtELo?si=Xo2N4SiFbeDLk5P3",
+        video: "https://www.youtube-nocookie.com/embed/zvA0HHhtELo",
         tebex: "https://mr-speeb-scripts.tebex.io/package/7865081",
 
         overview: [
