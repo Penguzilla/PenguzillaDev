@@ -675,7 +675,7 @@ const projects = {
         ],
     },
 
-    "haircare": {
+    "haircare-system": {
         title: "Penguzilla Haircare",
         category: "FiveM Development",
         status: "Developed",
