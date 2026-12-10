@@ -70,8 +70,7 @@ const projects = {
             },
         ],
 
-        // Add your Tebex URL here when ready:
-        // tebex: "https://your-tebex-store-link-here",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865182",
     },
 
 
@@ -248,8 +247,7 @@ const projects = {
             },
         ],
 
-        // Add your Tebex URL here when ready:
-        // tebex: "https://your-tebex-store-link-here",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865190",
     },
 
 
@@ -266,6 +264,7 @@ const projects = {
             "Player Interactions",
         ],
         video: "https://www.youtube-nocookie.com/embed/8Dj9DCAvr6A",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865186",
 
         overview: [
             "When words aren't enough... send the plakkie flying! The Penguzilla Plakkie Script brings a proper South African classic into the world of GTA V roleplay.",
@@ -450,6 +449,7 @@ const projects = {
             "ox_target",
         ],
         video: "https://www.youtube-nocookie.com/embed/Agny0g6bRmY",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865174",
 
         overview: [
             "Keep the city clean and get paid for it! Penguzilla Litter Collection introduces an interactive cleanup job for FiveM, giving players the opportunity to collect litter around designated beach and highway locations.",
@@ -536,6 +536,7 @@ const projects = {
             "Custom Minigames",
         ],
         video: "https://www.youtube-nocookie.com/embed/G0g9VvlUgu8",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865100",
 
         overview: [
             "Some secrets are better left buried... but where's the profit in that? Penguzilla Grave Robbing takes players into the darker side of Los Santos, where every grave holds a mystery, every mistake carries a risk, and some things should never be disturbed!",
@@ -669,6 +670,141 @@ const projects = {
                     "Rare loot hunting.",
                     "Paranormal encounters.",
                     "Risk-versus-reward gameplay.",
+                ],
+            },
+        ],
+    },
+
+    "haircare": {
+        title: "Penguzilla Haircare",
+        category: "FiveM Development",
+        status: "Developed",
+        description:
+            "A stylish and interactive FiveM hair customisation system that allows players to experiment with temporary hair dye, browse custom hairstyles, save personal favourites and switch between different looks on the go.",
+
+        technologies: [
+            "Lua",
+            "FiveM",
+            "Qbox",
+            "ox_inventory",
+            "ox_lib",
+            "ox_target",
+            "NUI",
+            "Custom Hairstyle Support",
+        ],
+
+        video: "https://youtu.be/zvA0HHhtELo",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865081",
+
+        overview: [
+            "Introducing Penguzilla Haircare, a stylish and interactive hair customisation system for FiveM, developed by Penguzilla Development!",
+            "Why stick to one hairstyle when you can change your look to match your mood?",
+            "Whether you're getting ready for a night out, experimenting with bold colours, or switching to your favourite everyday hairstyle, Penguzilla Haircare brings a whole new level of personalisation to your FiveM experience!",
+        ],
+
+        featureSections: [
+            {
+                icon: "🎨",
+                title: "Temporary Hair Dye",
+                subtitle: "Experiment with colour without permanently changing your character.",
+                layout: "featured",
+                features: [
+                    "Choose from 12 different hair dye colours.",
+                    "Change your character's hair colour instantly using inventory items.",
+                    "Experiment with new looks without permanently changing your character's appearance.",
+                    "Restore your original hair colour by washing out the temporary dye.",
+                    "Enjoy the freedom to change your look whenever the mood strikes.",
+                ],
+            },
+            {
+                icon: "🚿",
+                title: "Interactive Hair Washing",
+                subtitle: "Ready for a fresh start? Wash away your temporary hair colour.",
+                layout: "cards",
+                features: [
+                    "Approach a suitable water source.",
+                    "Use Third Eye to access the Wash Out Hair Dye interaction.",
+                    "Remove your temporary hair dye through an interactive washing system.",
+                    "Return to your character's original hair colour.",
+                ],
+            },
+            {
+                icon: "👜",
+                title: "Hair Accessories Bag",
+                subtitle: "Take your hairstyle collection with you wherever you go.",
+                layout: "featured",
+                features: [
+                    "Use a reusable Hair Accessories Bag to access your hairstyle collection.",
+                    "Browse available hairstyles using numerical style IDs.",
+                    "Supports custom hairstyle packs.",
+                    "Preview hairstyles on your character before applying them.",
+                    "Experiment with different looks without visiting a hair salon.",
+                ],
+            },
+            {
+                icon: "💜",
+                title: "Six Personal Favourite Hairstyles",
+                subtitle: "Keep your favourite looks close at hand.",
+                layout: "cards",
+                features: [
+                    "Save up to six personal favourite hairstyles in Quick Style slots.",
+                    "Switch between saved hairstyles whenever you like.",
+                    "Replace existing favourites with new hairstyles.",
+                    "Remove saved favourites whenever you want.",
+                    "Favourite selections are saved individually for each character.",
+                ],
+            },
+            {
+                icon: "✨",
+                title: "Custom Neon-Purple Interface",
+                subtitle: "A stylish interface designed to make customisation enjoyable.",
+                layout: "featured",
+                features: [
+                    "Modern, interactive NUI with custom neon-purple styling.",
+                    "Smooth hairstyle browsing experience.",
+                    "Live character previews while exploring hairstyles.",
+                    "Easy-to-use controls for browsing and applying styles.",
+                    "Quick Style slots for convenient access to personal favourites.",
+                ],
+            },
+            {
+                icon: "💇",
+                title: "Custom Hairstyle Support",
+                subtitle: "Bring even more variety to your character customisation.",
+                layout: "cards",
+                features: [
+                    "Supports custom hairstyle collections.",
+                    "Browse hairstyles through their numerical style IDs.",
+                    "Preview available hairstyles before applying them.",
+                    "Designed to support male and female freemode characters.",
+                    "Expand hairstyle choices through compatible custom hairstyle packs.",
+                ],
+            },
+            {
+                icon: "⚙️",
+                title: "Framework & Integrations",
+                subtitle: "Built around popular FiveM resources and frameworks.",
+                layout: "featured",
+                features: [
+                    "Qbox framework integration.",
+                    "ox_inventory integration for hair dye and accessories.",
+                    "ox_lib integration.",
+                    "ox_target integration for interactive hair washing.",
+                    "Supports male and female freemode characters.",
+                    "Designed for compatibility with custom hairstyle collections.",
+                ],
+            },
+            {
+                icon: "🌟",
+                title: "Designed for Everyday Roleplay",
+                subtitle: "Personalise your character and change your style whenever you want.",
+                layout: "cards",
+                features: [
+                    "Experiment with temporary hair colours.",
+                    "Browse and preview hairstyles on the go.",
+                    "Keep six favourite hairstyles ready in Quick Style slots.",
+                    "Change your appearance without relying on permanent character edits.",
+                    "Enjoy more freedom and personalisation in everyday roleplay.",
                 ],
             },
         ],

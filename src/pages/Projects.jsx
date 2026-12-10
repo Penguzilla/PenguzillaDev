@@ -20,7 +20,7 @@ const projects = [
         status: "Developed",
         technologies: ["Lua", "FiveM", "Qbox", "ox_inventory"],
         video: "https://www.youtube-nocookie.com/embed/BhESNpPF9CQ",
-        // tebex: "https://your-tebex-store-link-here",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865182",
         image: `${import.meta.env.BASE_URL}images/projects/fishing.png`,
     },
 
@@ -41,7 +41,7 @@ const projects = [
             "NUI",
         ],
         video: "https://www.youtube-nocookie.com/embed/lGweY-MPY-g",
-        // tebex: "https://your-tebex-store-link-here",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865190",
         image: `${import.meta.env.BASE_URL}images/projects/alcohol-making.png`,
     },
 
@@ -60,6 +60,7 @@ const projects = [
             "Player Interactions",
         ],
         video: "https://www.youtube-nocookie.com/embed/8Dj9DCAvr6A",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865186",
         image: `${import.meta.env.BASE_URL}images/projects/plakkie.png`,
     },
 
@@ -100,6 +101,7 @@ const projects = [
             "ox_target",
         ],
         video: "https://www.youtube-nocookie.com/embed/Agny0g6bRmY",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865174",
         image: `${import.meta.env.BASE_URL}images/projects/trash.png`,
     },
 
@@ -121,7 +123,29 @@ const projects = [
             "Custom Minigames",
         ],
         video: "https://www.youtube-nocookie.com/embed/G0g9VvlUgu8",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865100",
         image: `${import.meta.env.BASE_URL}images/projects/grave.png`,
+    },
+
+    {
+        id: "haircare-system",
+        title: "Haircare System",
+        category: "FiveM Development",
+        description:
+            "A FiveM haircare system that allows players to dye and wash out their hair, with a variety of dye colours as well as being able to style their hair on the go.",
+        status: "Developed",
+        technologies: [
+            "Lua",
+            "FiveM",
+            "Qbox",
+            "ox_inventory",
+            "ox_lib",
+            "ox_target",
+            "Custom Minigames",
+        ],
+        video: "https://youtu.be/zvA0HHhtELo",
+        tebex: "https://mr-speeb-scripts.tebex.io/package/7865081",
+        image: `${import.meta.env.BASE_URL}images/projects/haircare.png`,
     },
 
 

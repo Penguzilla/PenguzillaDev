@@ -211,6 +211,22 @@ function Contact() {
                             </div>
                         </a>
 
+                        <a
+                            href="https://mr-speeb-scripts.tebex.io/category/penguzilla-developme"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="contact-detail-link"
+                        >
+                            <div className="contact-detail-icon">
+                                <span className="linkedin-icon-text">in</span>
+                            </div>
+
+                            <div>
+                                <span>TeBex</span>
+                                <strong>View my profile</strong>
+                            </div>
+                        </a>
+
                         
                         <a
                             href="https://github.com/Penguzilla"
