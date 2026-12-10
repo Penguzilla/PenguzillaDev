@@ -261,7 +261,7 @@ function Projects() {
                         </Link>
 
                         {/* Tebex store link - enable when ready */}
-                        {/* {project.tebex && (
+                        {project.tebex && (
                             <a
                                 href={project.tebex}
                                 target="_blank"
@@ -270,7 +270,7 @@ function Projects() {
                             >
                                 View on Tebex
                             </a>
-                        )} */}
+                        )}
                     </article>
                 ))}
             </div>

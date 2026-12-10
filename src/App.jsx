@@ -68,8 +68,9 @@ function Home() {
                 </div>
             </section>
 
+
             {/* LATEST COMPLETED PROJECT */}
-            <section id="latest-project" className="section container">
+                <section id="latest-project" className="section container">
 
                 <div className="section-heading">
                     <span className="section-label">
@@ -77,67 +78,70 @@ function Home() {
                     </span>
 
                     <h2>
-                        Built With <span className="gradient-text">
-                            Passion.
-                        </span>
+                    Built With <span className="gradient-text">
+                    Passion.
+                    </span>
                     </h2>
 
                     <p>
-                        A closer look at my latest completed development
-                        project and the work that goes into bringing
-                        an idea to life.
+                    A closer look at my latest completed development
+                    project and the work that goes into bringing
+                    an idea to life.
                     </p>
-                </div>
+                    </div>
 
                 <article className="latest-project glass-card">
 
                     <div className="latest-project-content">
 
                         <span className="project-category">
-                            FiveM Development
+                        FiveM Development
                         </span>
 
                         <h3>
-                            Penguzilla Alcohol Making System
+                        Penguzilla Haircare
                         </h3>
 
                         <span className="project-status">
-                            <span className="status-dot"></span>
-                            Completed
+                        <span className="status-dot"></span>
+                        Completed
                         </span>
 
                         <p>
-                            A feature-rich brewing and distilling system
-                            designed to bring an entirely new production
-                            experience to FiveM roleplay servers.
+                            A stylish and interactive hair customisation
+                            system that gives FiveM players the freedom
+                            to experiment with temporary hair colours,
+                            explore custom hairstyles and save their
+                            favourite looks.
                         </p>
 
-                        <ul className="latest-project-features">
-                            <li>Interactive harvesting and ingredient gathering</li>
-                            <li>Fermentation, ageing and production systems</li>
-                            <li>Custom Brewer's Tablet</li>
-                            <li>Interactive production minigames</li>
-                            <li>Persistent equipment and production racks</li>
-                        </ul>
+                    <ul className="latest-project-features">
+                        <li>12 temporary hair dye colours</li>
+                    <li>Interactive hair washing to restore original colour</li>
+                    <li>Reusable Hair Accessories Bag</li>
+                    <li>Six personal favourite hairstyle slots</li>
+                    <li>Live hairstyle previews and custom neon-purple interface</li>
+                    </ul>
 
-                        <a
-                            href="/projects/alcohol-making"
-                            className="neon-button"
-                        >
-                            Explore This Project →
-                        </a>
+                    <a
+                    href="/projects/haircare"
+                    className="neon-button"
+                    >
+                    Explore This Project →
+                    </a>
 
                     </div>
 
-                    <div className="latest-project-visual">
-                        <div className="project-visual-glow"></div>
+                <div className="latest-project-visual">
+                    <div className="project-visual-glow"></div>
                         <img
-                            src={`${import.meta.env.BASE_URL}images/alcohol-maker-showcase.png`}
-                            alt="Penguzilla Alcohol Making System showcase"
+                            src={`${import.meta.env.BASE_URL}images/haircare-showcase.png`}
+                            alt="Penguzilla Haircare FiveM hair customisation system showcase"
                         />
                     </div>
 
-                </article>
+            </article>
+
 
                 <div className="homepage-project-link">
                     <a href="/projects" className="text-link">

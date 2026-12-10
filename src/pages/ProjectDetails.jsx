@@ -1111,7 +1111,7 @@ function ProjectDetails() {
                     </div>
 
                     {/* Enable this when a Tebex link is available */}
-                    {/* {project.tebex && (
+                    {project.tebex && (
                         <div className="project-sidebar-card glass-card">
                             <h3>Get This Resource</h3>
                             <p>Interested in this project for your server?</p>
@@ -1124,7 +1124,7 @@ function ProjectDetails() {
                                 View on Tebex
                             </a>
                         </div>
-                    )} */}
+                    )}
 
                 </aside>
             </div>
