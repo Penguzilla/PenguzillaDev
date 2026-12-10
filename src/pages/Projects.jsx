@@ -143,7 +143,7 @@ const projects = [
             "ox_target",
             "Custom Minigames",
         ],
-        video: "https://youtu.be/zvA0HHhtELo",
+        video: "https://youtu.be/zvA0HHhtELo?si=Xo2N4SiFbeDLk5P3",
         tebex: "https://mr-speeb-scripts.tebex.io/package/7865081",
         image: `${import.meta.env.BASE_URL}images/projects/haircare.png`,
     },

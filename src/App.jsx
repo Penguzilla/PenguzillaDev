@@ -1,5 +1,5 @@
 
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Projects from "./pages/Projects";
 import ProjectDetails from "./pages/ProjectDetails";
@@ -123,12 +123,12 @@ function Home() {
                     <li>Live hairstyle previews and custom neon-purple interface</li>
                     </ul>
 
-                    <a
-                    href="/projects/haircare"
-                    className="neon-button"
+                    <Link
+                        to="/projects/haircare"
+                        className="neon-button"
                     >
-                    Explore This Project →
-                    </a>
+                        Explore This Project →
+                    </Link>
 
                     </div>
 
@@ -144,9 +144,9 @@ function Home() {
 
 
                 <div className="homepage-project-link">
-                    <a href="/projects" className="text-link">
+                    <Link to="/projects" className="text-link">
                         Explore All Projects →
-                    </a>
+                    </Link>
                 </div>
 
             </section>
